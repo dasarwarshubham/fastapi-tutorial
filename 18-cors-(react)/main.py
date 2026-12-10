@@ -4,7 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 app = FastAPI()
 
 # Allowed Origins for (front-end url)
-origin = {"http://localhost:3000"}
+origin = ["http://localhost:3000"]
 
 app.add_middleware(
     CORSMiddleware,
