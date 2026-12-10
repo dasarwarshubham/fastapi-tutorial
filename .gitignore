@@ -224,3 +224,4 @@ __marimo__/
 
 # FastAPI stuff:
 *db
+uploads/
