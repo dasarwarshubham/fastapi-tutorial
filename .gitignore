@@ -225,3 +225,4 @@ __marimo__/
 # FastAPI stuff:
 *db
 uploads/
+node_modules/
