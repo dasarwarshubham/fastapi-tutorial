@@ -1,7 +1,3 @@
-import time
-
-import requests
-from bs4 import BeautifulSoup
 from fastapi import FastAPI, Request, status
 from fastapi.responses import JSONResponse
 from slowapi import Limiter
